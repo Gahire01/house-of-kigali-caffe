@@ -1,0 +1,6 @@
+{
+  "name": "House of Coffee Kigali",
+  "description": "Premium coffee store, cakes, and food destination located in Kigali City Market, Rwanda.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
